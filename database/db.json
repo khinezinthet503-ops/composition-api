@@ -1,0 +1,67 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "post title 1",
+      "body": "post body 1"
+    },
+    {
+      "id": "2",
+      "title": "post title 2",
+      "body": "post body 2"
+    },
+    {
+      "id": "3",
+      "title": "post title 3",
+      "body": "post body 3"
+    },
+    {
+      "id": "4",
+      "title": "Title update",
+      "body": "Body Update",
+      "tags": [
+        "web developer",
+        "vue.js"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "title id",
+      "body": "body id",
+      "tags": [
+        "id"
+      ]
+    },
+    {
+      "id": "bGGNBiiYGMU",
+      "title": "title update",
+      "body": "body update",
+      "tags": [
+        "update"
+      ]
+    },
+    {
+      "id": "CHjkTxNbuUA",
+      "title": "title update 1",
+      "body": "body update 1",
+      "tags": [
+        "update"
+      ]
+    },
+    {
+      "title": "title update 2",
+      "body": "body update 2",
+      "tags": [],
+      "id": "vw3DFUw7jc4"
+    },
+    {
+      "title": "Update",
+      "body": "Update",
+      "tags": [
+        "update"
+      ],
+      "id": "J2g41XrYlio"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
